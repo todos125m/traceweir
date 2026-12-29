@@ -2,6 +2,10 @@
 
 **Catch stale tool calls and replay the decisions behind them.**
 
+![Two workers read 0. TraceWeir retries a stale write at event 5, then the counter reaches 2 at event 7. Replay shows both states.](docs/counter-replay.gif)
+
+[Try the demo locally](#see-the-collision) · 16-second animation of a recorded CLI run · No API key needed
+
 Two workers read a counter at zero. Each writes one. Both tools succeed, but you lose an increment.
 
 TraceWeir checks the versions each worker saw before it accepts a write. It retries stale proposals and stores every decision in SQLite. You can step back to the conflicting read without running either tool again.
@@ -33,6 +37,8 @@ The first wave launched both increments. At event 4 the first write advanced the
 ```sh
 traceweir timeline sample
 traceweir show sample --at 4
+traceweir show sample --at 5
+traceweir show sample --at 7
 traceweir why sample worker_1
 traceweir debug sample
 ```

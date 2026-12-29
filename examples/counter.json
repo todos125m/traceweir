@@ -1,0 +1,48 @@
+{
+  "initial": {
+    "counter": 0
+  },
+  "width": 2,
+  "steps": [
+    {
+      "id": "worker_0",
+      "tool": "increment",
+      "args": {
+        "key": "counter"
+      },
+      "reads": [
+        "counter"
+      ],
+      "writes": [
+        "counter"
+      ]
+    },
+    {
+      "id": "worker_1",
+      "tool": "increment",
+      "args": {
+        "key": "counter"
+      },
+      "reads": [
+        "counter"
+      ],
+      "writes": [
+        "counter"
+      ]
+    },
+    {
+      "id": "validate",
+      "tool": "assert",
+      "args": {
+        "counter": 2
+      },
+      "reads": [
+        "counter"
+      ],
+      "needs": [
+        "worker_0",
+        "worker_1"
+      ]
+    }
+  ]
+}

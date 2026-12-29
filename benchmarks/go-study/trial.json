@@ -1,0 +1,27 @@
+{
+  "purpose": "Actual coding with no cache reads or writes on either side",
+  "pairs": 9,
+  "repeats_per_feature": 3,
+  "model": "gpt-6.1-terra",
+  "effort": "low",
+  "verbosity": "CLI default, both arms",
+  "plain": "Direct Codex exec, default tool configuration, supplied source, exact string replacements, no MCP",
+  "optimized": "TraceWeir go_view, trimmed CLI capabilities, selected numbered Go source, line edits",
+  "shared": "Identical feature text, role, source files, locked paths, quality gate, runtime checks and separate hidden cases",
+  "cache": "Every proposal has a fresh 128-bit ID in the first line of the temporary role. Recorded cached_input_tokens and cache_write_input_tokens must both equal zero for each event in both arms. No subtraction, replay, deliberate warm-up or simulated rates.",
+  "primary": "All input plus output across every attempt including validation failures and repairs",
+  "secondary": [
+    "elapsed seconds",
+    "standard API cost",
+    "format and edit failures",
+    "build and Go test failures",
+    "acceptance errors",
+    "tasks fully solved"
+  ],
+  "max_attempts_each": 3,
+  "schedule": "Rotating features, alternating starts, 400 ms stagger, one independent pair at a time",
+  "stopping_rule": "Nine zero-hit pairs. Test both counters on every call. If a nonzero counter appears in either arm, retain both logs in incoming and retry that pair with fresh IDs up to twice. Stop for review on repeated cache hits or missing counters. Never retry or exclude for task outcome.",
+  "timing": "Start before context preparation. Include all CLI, edits, host checks, go test, queueing and retries, exclude checkout copy and independent evaluation.",
+  "prices": "See prices.json",
+  "preflight": "One preliminary gzip pair ran with explicit low verbosity but showed cache reads. Two no-source probes with default verbosity then returned zero on both counters. None counted here."
+}

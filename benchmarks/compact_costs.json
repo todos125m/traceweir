@@ -1,0 +1,150 @@
+{
+  "basis": "Estimates using observed text tokens and Standard rates, not a bill.",
+  "codex": "https://developers.openai.com/codex/pricing/",
+  "api": "https://developers.openai.com/api/docs/models/gpt-6.1-terra",
+  "totals": {
+    "plain": {
+      "fresh_input": 63351,
+      "output": 20542,
+      "cached": 595825,
+      "excluding_cached": 83893,
+      "usd_standard": "0.19585225",
+      "codex_credits_standard": "4.89630625",
+      "usd_omit_cached_reads": "0.166061",
+      "usd_all_inputs_fresh": "0.761886",
+      "seconds": 522.149
+    },
+    "single": {
+      "fresh_input": 101576,
+      "output": 17591,
+      "cached": 19968,
+      "excluding_cached": 119167,
+      "usd_standard": "0.1905294",
+      "codex_credits_standard": "4.763235",
+      "usd_omit_cached_reads": "0.189531",
+      "usd_all_inputs_fresh": "0.209499",
+      "seconds": 300.378
+    },
+    "shared": {
+      "fresh_input": 37998,
+      "output": 10992,
+      "cached": 0,
+      "excluding_cached": 48990,
+      "usd_standard": "0.092958",
+      "codex_credits_standard": "2.32395",
+      "usd_omit_cached_reads": "0.092958",
+      "usd_all_inputs_fresh": "0.092958",
+      "seconds": 165.153
+    }
+  },
+  "rounds": [
+    {
+      "round": 1,
+      "shared": {
+        "fresh_input": 12668,
+        "output": 3865,
+        "cached": 0,
+        "excluding_cached": 16533,
+        "usd_standard": "0.031993",
+        "codex_credits_standard": "0.799825",
+        "usd_omit_cached_reads": "0.031993",
+        "usd_all_inputs_fresh": "0.031993",
+        "seconds": 58.74
+      },
+      "plain": {
+        "fresh_input": 23916,
+        "output": 6359,
+        "cached": 180216,
+        "excluding_cached": 30275,
+        "usd_standard": "0.0647218",
+        "codex_credits_standard": "1.618045",
+        "usd_omit_cached_reads": "0.055711",
+        "usd_all_inputs_fresh": "0.235927",
+        "seconds": 163.276
+      },
+      "single": {
+        "fresh_input": 48642,
+        "output": 7065,
+        "cached": 0,
+        "excluding_cached": 55707,
+        "usd_standard": "0.083967",
+        "codex_credits_standard": "2.099175",
+        "usd_omit_cached_reads": "0.083967",
+        "usd_all_inputs_fresh": "0.083967",
+        "seconds": 118.734
+      }
+    },
+    {
+      "round": 2,
+      "shared": {
+        "fresh_input": 12666,
+        "output": 3881,
+        "cached": 0,
+        "excluding_cached": 16547,
+        "usd_standard": "0.032071",
+        "codex_credits_standard": "0.801775",
+        "usd_omit_cached_reads": "0.032071",
+        "usd_all_inputs_fresh": "0.032071",
+        "seconds": 56.728
+      },
+      "plain": {
+        "fresh_input": 25121,
+        "output": 7543,
+        "cached": 195580,
+        "excluding_cached": 32664,
+        "usd_standard": "0.072615",
+        "codex_credits_standard": "1.815375",
+        "usd_omit_cached_reads": "0.062836",
+        "usd_all_inputs_fresh": "0.258416",
+        "seconds": 182.439
+      },
+      "single": {
+        "fresh_input": 26467,
+        "output": 5167,
+        "cached": 9984,
+        "excluding_cached": 31634,
+        "usd_standard": "0.0528012",
+        "codex_credits_standard": "1.32003",
+        "usd_omit_cached_reads": "0.052302",
+        "usd_all_inputs_fresh": "0.062286",
+        "seconds": 90.889
+      }
+    },
+    {
+      "round": 3,
+      "shared": {
+        "fresh_input": 12664,
+        "output": 3246,
+        "cached": 0,
+        "excluding_cached": 15910,
+        "usd_standard": "0.028894",
+        "codex_credits_standard": "0.72235",
+        "usd_omit_cached_reads": "0.028894",
+        "usd_all_inputs_fresh": "0.028894",
+        "seconds": 49.685
+      },
+      "plain": {
+        "fresh_input": 14314,
+        "output": 6640,
+        "cached": 220029,
+        "excluding_cached": 20954,
+        "usd_standard": "0.05851545",
+        "codex_credits_standard": "1.46288625",
+        "usd_omit_cached_reads": "0.047514",
+        "usd_all_inputs_fresh": "0.267543",
+        "seconds": 176.434
+      },
+      "single": {
+        "fresh_input": 26467,
+        "output": 5359,
+        "cached": 9984,
+        "excluding_cached": 31826,
+        "usd_standard": "0.0537612",
+        "codex_credits_standard": "1.34403",
+        "usd_omit_cached_reads": "0.053262",
+        "usd_all_inputs_fresh": "0.063246",
+        "seconds": 90.755
+      }
+    }
+  ]
+}

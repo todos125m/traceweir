@@ -1,0 +1,770 @@
+{
+  "included": [
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      3,
+      3
+    ],
+    [
+      4,
+      1
+    ],
+    [
+      5,
+      3
+    ],
+    [
+      7,
+      2
+    ]
+  ],
+  "cache_disqualified": [
+    [
+      1,
+      1
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      3,
+      2
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      5,
+      2
+    ],
+    [
+      6,
+      1
+    ],
+    [
+      6,
+      2
+    ],
+    [
+      6,
+      3
+    ],
+    [
+      7,
+      1
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      8,
+      2
+    ],
+    [
+      8,
+      3
+    ],
+    [
+      9,
+      1
+    ],
+    [
+      9,
+      2
+    ],
+    [
+      9,
+      3
+    ]
+  ],
+  "usage": [
+    {
+      "name": "1_gzip_plain",
+      "phase": "preflight",
+      "requests": 1,
+      "input": 7768,
+      "cached": 7765,
+      "output": 1047,
+      "cache_write": 0,
+      "seconds": 44.31831589999638,
+      "usd": 0.00562625,
+      "host_pass": true
+    },
+    {
+      "name": "2_gzip_optimized",
+      "phase": "preflight",
+      "requests": 1,
+      "input": 4486,
+      "cached": 4483,
+      "output": 595,
+      "cache_write": 0,
+      "seconds": 40.149737599997025,
+      "usd": 0.00320215,
+      "host_pass": true
+    },
+    {
+      "name": "1_gzip_plain_attempt1",
+      "phase": "excluded_pair",
+      "requests": 1,
+      "input": 7777,
+      "cached": 3840,
+      "output": 948,
+      "cache_write": 0,
+      "seconds": 22.239782900003775,
+      "usd": 0.008869,
+      "host_pass": true
+    },
+    {
+      "name": "2_gzip_optimized_attempt1",
+      "phase": "excluded_pair",
+      "requests": 1,
+      "input": 4487,
+      "cached": 0,
+      "output": 750,
+      "cache_write": 0,
+      "seconds": 19.51222269999562,
+      "usd": 0.008237,
+      "host_pass": true
+    },
+    {
+      "name": "1_gzip_plain_attempt2",
+      "phase": "primary",
+      "requests": 1,
+      "input": 7765,
+      "cached": 0,
+      "output": 875,
+      "cache_write": 0,
+      "seconds": 21.717229800000496,
+      "usd": 0.01214,
+      "host_pass": true
+    },
+    {
+      "name": "2_gzip_optimized_attempt2",
+      "phase": "primary",
+      "requests": 1,
+      "input": 4485,
+      "cached": 0,
+      "output": 621,
+      "cache_write": 0,
+      "seconds": 18.831518499995582,
+      "usd": 0.00759,
+      "host_pass": true
+    },
+    {
+      "name": "3_combine_optimized_attempt1",
+      "phase": "primary",
+      "requests": 1,
+      "input": 4531,
+      "cached": 0,
+      "output": 997,
+      "cache_write": 0,
+      "seconds": 21.781916899999487,
+      "usd": 0.009516,
+      "host_pass": true
+    },
+    {
+      "name": "4_combine_plain_attempt1",
+      "phase": "primary",
+      "requests": 1,
+      "input": 7822,
+      "cached": 0,
+      "output": 1468,
+      "cache_write": 0,
+      "seconds": 27.76296100000036,
+      "usd": 0.015162,
+      "host_pass": true
+    },
+    {
+      "name": "5_top_plain_attempt1",
+      "phase": "excluded_pair",
+      "requests": 1,
+      "input": 7793,
+      "cached": 3840,
+      "output": 1809,
+      "cache_write": 0,
+      "seconds": 30.656624499999452,
+      "usd": 0.01319,
+      "host_pass": true
+    },
+    {
+      "name": "6_top_optimized_attempt1",
+      "phase": "excluded_pair",
+      "requests": 1,
+      "input": 4510,
+      "cached": 2304,
+      "output": 1332,
+      "cache_write": 0,
+      "seconds": 25.24417849999736,
+      "usd": 0.0089812,
+      "host_pass": true
+    },
+    {
+      "name": "5_top_plain_attempt2",
+      "phase": "excluded_pair",
+      "requests": 1,
+      "input": 7803,
+      "cached": 3840,
+      "output": 1845,
+      "cache_write": 0,
+      "seconds": 32.628451999997196,
+      "usd": 0.01338,
+      "host_pass": true
+    },
+    {
+      "name": "6_top_optimized_attempt2",
+      "phase": "excluded_pair",
+      "requests": 1,
+      "input": 4511,
+      "cached": 0,
+      "output": 1297,
+      "cache_write": 0,
+      "seconds": 26.113676100001612,
+      "usd": 0.010996,
+      "host_pass": true
+    },
+    {
+      "name": "5_top_plain_attempt3",
+      "phase": "primary",
+      "requests": 1,
+      "input": 7799,
+      "cached": 0,
+      "output": 1668,
+      "cache_write": 0,
+      "seconds": 30.507329799998843,
+      "usd": 0.016139,
+      "host_pass": true
+    },
+    {
+      "name": "6_top_optimized_attempt3",
+      "phase": "primary",
+      "requests": 1,
+      "input": 4509,
+      "cached": 0,
+      "output": 1264,
+      "cache_write": 0,
+      "seconds": 25.15334090000397,
+      "usd": 0.010829,
+      "host_pass": true
+    },
+    {
+      "name": "7_combine_optimized_attempt1",
+      "phase": "primary",
+      "requests": 1,
+      "input": 4532,
+      "cached": 0,
+      "output": 937,
+      "cache_write": 0,
+      "seconds": 20.309257399996568,
+      "usd": 0.009217,
+      "host_pass": true
+    },
+    {
+      "name": "8_combine_plain_attempt1",
+      "phase": "primary",
+      "requests": 1,
+      "input": 7812,
+      "cached": 0,
+      "output": 1447,
+      "cache_write": 0,
+      "seconds": 26.268930499994894,
+      "usd": 0.015047,
+      "host_pass": true
+    },
+    {
+      "name": "9_top_plain_attempt1",
+      "phase": "excluded_pair",
+      "requests": 1,
+      "input": 7799,
+      "cached": 3840,
+      "output": 1716,
+      "cache_write": 0,
+      "seconds": 31.697900899998785,
+      "usd": 0.012731,
+      "host_pass": true
+    },
+    {
+      "name": "10_top_optimized_attempt1",
+      "phase": "excluded_pair",
+      "requests": 1,
+      "input": 4514,
+      "cached": 0,
+      "output": 1247,
+      "cache_write": 0,
+      "seconds": 23.88878979999572,
+      "usd": 0.010749,
+      "host_pass": true
+    },
+    {
+      "name": "9_top_plain_attempt2",
+      "phase": "excluded_pair",
+      "requests": 1,
+      "input": 7800,
+      "cached": 3840,
+      "output": 1909,
+      "cache_write": 0,
+      "seconds": 32.16122849999374,
+      "usd": 0.013697,
+      "host_pass": true
+    },
+    {
+      "name": "10_top_optimized_attempt2",
+      "phase": "excluded_pair",
+      "requests": 1,
+      "input": 4511,
+      "cached": 0,
+      "output": 1317,
+      "cache_write": 0,
+      "seconds": 25.560114499996416,
+      "usd": 0.011096,
+      "host_pass": true
+    },
+    {
+      "name": "9_top_plain_attempt3",
+      "phase": "primary",
+      "requests": 1,
+      "input": 7795,
+      "cached": 0,
+      "output": 1820,
+      "cache_write": 0,
+      "seconds": 37.93621699999494,
+      "usd": 0.016895,
+      "host_pass": true
+    },
+    {
+      "name": "10_top_optimized_attempt3",
+      "phase": "primary",
+      "requests": 1,
+      "input": 4516,
+      "cached": 0,
+      "output": 1340,
+      "cache_write": 0,
+      "seconds": 32.15234100000089,
+      "usd": 0.011216,
+      "host_pass": true
+    },
+    {
+      "name": "11_gzip_optimized_attempt1",
+      "phase": "excluded_pair",
+      "requests": 1,
+      "input": 4488,
+      "cached": 2304,
+      "output": 767,
+      "cache_write": 0,
+      "seconds": 18.055155000001832,
+      "usd": 0.0061342,
+      "host_pass": true
+    },
+    {
+      "name": "12_gzip_plain_attempt1",
+      "phase": "excluded_pair",
+      "requests": 1,
+      "input": 7765,
+      "cached": 0,
+      "output": 978,
+      "cache_write": 0,
+      "seconds": 23.309589399999822,
+      "usd": 0.012655,
+      "host_pass": true
+    },
+    {
+      "name": "11_gzip_optimized_attempt2",
+      "phase": "excluded_pair",
+      "requests": 1,
+      "input": 4485,
+      "cached": 2304,
+      "output": 778,
+      "cache_write": 0,
+      "seconds": 18.907893800002057,
+      "usd": 0.0061862,
+      "host_pass": true
+    },
+    {
+      "name": "12_gzip_plain_attempt2",
+      "phase": "excluded_pair",
+      "requests": 1,
+      "input": 7767,
+      "cached": 3840,
+      "output": 883,
+      "cache_write": 0,
+      "seconds": 21.400645300003816,
+      "usd": 0.008534,
+      "host_pass": true
+    },
+    {
+      "name": "11_gzip_optimized_attempt3",
+      "phase": "excluded_pair",
+      "requests": 1,
+      "input": 4487,
+      "cached": 2304,
+      "output": 746,
+      "cache_write": 0,
+      "seconds": 19.42062640000222,
+      "usd": 0.0060282,
+      "host_pass": true
+    },
+    {
+      "name": "12_gzip_plain_attempt3",
+      "phase": "excluded_pair",
+      "requests": 1,
+      "input": 7769,
+      "cached": 3840,
+      "output": 810,
+      "cache_write": 0,
+      "seconds": 22.1248781999966,
+      "usd": 0.008171,
+      "host_pass": true
+    },
+    {
+      "name": "13_top_plain_attempt1",
+      "phase": "excluded_pair",
+      "requests": 1,
+      "input": 7799,
+      "cached": 3840,
+      "output": 1985,
+      "cache_write": 0,
+      "seconds": 33.07619210000121,
+      "usd": 0.014076,
+      "host_pass": true
+    },
+    {
+      "name": "14_top_optimized_attempt1",
+      "phase": "excluded_pair",
+      "requests": 1,
+      "input": 4512,
+      "cached": 2304,
+      "output": 1339,
+      "cache_write": 0,
+      "seconds": 26.940946599999734,
+      "usd": 0.0090182,
+      "host_pass": true
+    },
+    {
+      "name": "13_top_plain_attempt2",
+      "phase": "primary",
+      "requests": 1,
+      "input": 7794,
+      "cached": 0,
+      "output": 1783,
+      "cache_write": 0,
+      "seconds": 32.719142900001316,
+      "usd": 0.016709,
+      "host_pass": true
+    },
+    {
+      "name": "14_top_optimized_attempt2",
+      "phase": "primary",
+      "requests": 1,
+      "input": 4514,
+      "cached": 0,
+      "output": 1293,
+      "cache_write": 0,
+      "seconds": 24.165335600002436,
+      "usd": 0.010979,
+      "host_pass": true
+    },
+    {
+      "name": "15_gzip_optimized_attempt1",
+      "phase": "excluded_pair",
+      "requests": 1,
+      "input": 4486,
+      "cached": 0,
+      "output": 778,
+      "cache_write": 0,
+      "seconds": 18.6648486999984,
+      "usd": 0.008376,
+      "host_pass": true
+    },
+    {
+      "name": "16_gzip_plain_attempt1",
+      "phase": "excluded_pair",
+      "requests": 1,
+      "input": 7769,
+      "cached": 3840,
+      "output": 804,
+      "cache_write": 0,
+      "seconds": 21.069188399997074,
+      "usd": 0.008141,
+      "host_pass": true
+    },
+    {
+      "name": "15_gzip_optimized_attempt2",
+      "phase": "excluded_pair",
+      "requests": 1,
+      "input": 4479,
+      "cached": 0,
+      "output": 824,
+      "cache_write": 0,
+      "seconds": 20.39835669999593,
+      "usd": 0.008599,
+      "host_pass": true
+    },
+    {
+      "name": "16_gzip_plain_attempt2",
+      "phase": "excluded_pair",
+      "requests": 1,
+      "input": 7764,
+      "cached": 3840,
+      "output": 964,
+      "cache_write": 0,
+      "seconds": 22.725142200004484,
+      "usd": 0.008936,
+      "host_pass": true
+    },
+    {
+      "name": "15_gzip_optimized_attempt3",
+      "phase": "excluded_pair",
+      "requests": 1,
+      "input": 4480,
+      "cached": 0,
+      "output": 766,
+      "cache_write": 0,
+      "seconds": 19.946577100003196,
+      "usd": 0.00831,
+      "host_pass": true
+    },
+    {
+      "name": "16_gzip_plain_attempt3",
+      "phase": "excluded_pair",
+      "requests": 1,
+      "input": 7772,
+      "cached": 3840,
+      "output": 983,
+      "cache_write": 0,
+      "seconds": 22.67772110000078,
+      "usd": 0.009039,
+      "host_pass": true
+    },
+    {
+      "name": "17_combine_plain_attempt1",
+      "phase": "excluded_pair",
+      "requests": 1,
+      "input": 7817,
+      "cached": 3840,
+      "output": 1512,
+      "cache_write": 0,
+      "seconds": 26.448939200003224,
+      "usd": 0.011729,
+      "host_pass": true
+    },
+    {
+      "name": "18_combine_optimized_attempt1",
+      "phase": "excluded_pair",
+      "requests": 1,
+      "input": 4533,
+      "cached": 0,
+      "output": 1048,
+      "cache_write": 0,
+      "seconds": 21.5135025999989,
+      "usd": 0.009773,
+      "host_pass": true
+    },
+    {
+      "name": "17_combine_plain_attempt2",
+      "phase": "excluded_pair",
+      "requests": 1,
+      "input": 7816,
+      "cached": 3840,
+      "output": 1324,
+      "cache_write": 0,
+      "seconds": 26.4125692000016,
+      "usd": 0.010788,
+      "host_pass": true
+    },
+    {
+      "name": "18_combine_optimized_attempt2",
+      "phase": "excluded_pair",
+      "requests": 1,
+      "input": 4533,
+      "cached": 0,
+      "output": 962,
+      "cache_write": 0,
+      "seconds": 21.11587139999756,
+      "usd": 0.009343,
+      "host_pass": true
+    },
+    {
+      "name": "17_combine_plain_attempt3",
+      "phase": "excluded_pair",
+      "requests": 1,
+      "input": 7816,
+      "cached": 3840,
+      "output": 1376,
+      "cache_write": 0,
+      "seconds": 26.050904299998365,
+      "usd": 0.011048,
+      "host_pass": true
+    },
+    {
+      "name": "18_combine_optimized_attempt3",
+      "phase": "excluded_pair",
+      "requests": 1,
+      "input": 4536,
+      "cached": 0,
+      "output": 1103,
+      "cache_write": 0,
+      "seconds": 23.216517699998803,
+      "usd": 0.010051,
+      "host_pass": true
+    }
+  ],
+  "probes": [
+    {
+      "mode": "optimized",
+      "trial_id": "ddd4a3606bb245debb109ce2831f73df",
+      "input_tokens": 2863,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 23
+    },
+    {
+      "mode": "plain",
+      "trial_id": "cad699cf695f49ca8cb7c3f966a64cc3",
+      "input_tokens": 6292,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 23
+    }
+  ],
+  "all_model_requests": 46,
+  "all_trials_usd": 0.4665144,
+  "primary_requests": 12,
+  "errors": {
+    "plain": {
+      "test_invocations": 6,
+      "unit_errors": 0,
+      "edit_errors": 0,
+      "format_errors": 0,
+      "checks_failed": 0,
+      "acceptance_failed": 0,
+      "failed_tasks": 0,
+      "failed_go_tests": 0,
+      "retries": 0,
+      "cli_item_errors": 0
+    },
+    "optimized": {
+      "test_invocations": 6,
+      "unit_errors": 0,
+      "edit_errors": 0,
+      "format_errors": 0,
+      "checks_failed": 0,
+      "acceptance_failed": 0,
+      "failed_tasks": 0,
+      "failed_go_tests": 0,
+      "retries": 0,
+      "cli_item_errors": 0
+    }
+  },
+  "by_round_pct": [
+    {
+      "input": 42.166,
+      "fresh_input": 42.166,
+      "requests": 0.0,
+      "format_errors": null,
+      "usd_standard": 35.694,
+      "usd_exclude_cached": 35.694,
+      "usd_all_input_fresh": 35.694,
+      "cached": null,
+      "output": 28.148,
+      "total": 40.114,
+      "uncached_plus_output": 40.114,
+      "seconds": 17.778,
+      "calls": null,
+      "edit_errors": null,
+      "build_errors": null,
+      "mcp_errors": null,
+      "conflicts": null,
+      "acceptance_passed": 0.0,
+      "failures": null,
+      "task_ok": 0.0,
+      "failed_go_tests": null,
+      "edit_s": -1462.5,
+      "compile_s": -7.123,
+      "edit_ops": 52.941,
+      "checks": 0.0,
+      "tool_error_runs": null,
+      "tool_errors": null
+    },
+    {
+      "input": 42.026,
+      "fresh_input": 42.026,
+      "requests": 0.0,
+      "format_errors": null,
+      "usd_standard": 36.031,
+      "usd_exclude_cached": 36.031,
+      "usd_all_input_fresh": 36.031,
+      "cached": null,
+      "output": 30.303,
+      "total": 39.997,
+      "uncached_plus_output": 39.997,
+      "seconds": 18.291,
+      "calls": null,
+      "edit_errors": null,
+      "build_errors": null,
+      "mcp_errors": null,
+      "conflicts": null,
+      "acceptance_passed": 0.0,
+      "failures": null,
+      "task_ok": 0.0,
+      "failed_go_tests": null,
+      "edit_s": -1334.483,
+      "compile_s": -3.417,
+      "edit_ops": 57.143,
+      "checks": 0.0,
+      "tool_error_runs": null,
+      "tool_errors": null
+    },
+    {
+      "input": 42.084,
+      "fresh_input": 42.084,
+      "requests": 0.0,
+      "format_errors": null,
+      "usd_standard": 34.293,
+      "usd_exclude_cached": 34.293,
+      "usd_all_input_fresh": 34.293,
+      "cached": null,
+      "output": 27.482,
+      "total": 39.365,
+      "uncached_plus_output": 39.365,
+      "seconds": 26.144,
+      "calls": null,
+      "edit_errors": null,
+      "build_errors": null,
+      "mcp_errors": null,
+      "conflicts": null,
+      "acceptance_passed": 0.0,
+      "failures": null,
+      "task_ok": 0.0,
+      "failed_go_tests": null,
+      "edit_s": -2000.0,
+      "compile_s": 2.646,
+      "edit_ops": 70.0,
+      "checks": 0.0,
+      "tool_error_runs": null,
+      "tool_errors": null
+    }
+  ],
+  "drop_one_pair_range_pct": {
+    "total": [
+      39.75,
+      40.135
+    ],
+    "usd_standard": [
+      34.934,
+      36.121
+    ],
+    "seconds": [
+      18.007,
+      20.676
+    ]
+  }
+}

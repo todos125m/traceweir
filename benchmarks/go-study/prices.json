@@ -1,0 +1,11 @@
+{
+  "model": "gpt-6.1-terra",
+  "tier": "Standard",
+  "source": "https://developers.openai.com/api/docs/models/gpt-6.1-terra",
+  "unit": "USD per million text tokens",
+  "input": 1,
+  "cached": 0.05,
+  "output": 5,
+  "write_30min": 1.25,
+  "max_short_input": 272000
+}

@@ -1,0 +1,270 @@
+{
+  "individual": [
+    {
+      "name": "3_combine_optimized_attempt1",
+      "mode": "optimized",
+      "task": "combine",
+      "input": 4531,
+      "output": 997,
+      "total": 5528,
+      "usd_standard": 0.009516,
+      "seconds": 21.781916899999487,
+      "task_ok": true,
+      "acceptance_passed": 12,
+      "retries": 0
+    },
+    {
+      "name": "7_combine_optimized_attempt1",
+      "mode": "optimized",
+      "task": "combine",
+      "input": 4532,
+      "output": 937,
+      "total": 5469,
+      "usd_standard": 0.009217,
+      "seconds": 20.309257399996568,
+      "task_ok": true,
+      "acceptance_passed": 12,
+      "retries": 0
+    },
+    {
+      "name": "4_combine_plain_attempt1",
+      "mode": "plain",
+      "task": "combine",
+      "input": 7822,
+      "output": 1468,
+      "total": 9290,
+      "usd_standard": 0.015162,
+      "seconds": 27.76296100000036,
+      "task_ok": true,
+      "acceptance_passed": 12,
+      "retries": 0
+    },
+    {
+      "name": "8_combine_plain_attempt1",
+      "mode": "plain",
+      "task": "combine",
+      "input": 7812,
+      "output": 1447,
+      "total": 9259,
+      "usd_standard": 0.015047,
+      "seconds": 26.268930499994894,
+      "task_ok": true,
+      "acceptance_passed": 12,
+      "retries": 0
+    },
+    {
+      "name": "2_gzip_optimized_attempt1",
+      "mode": "optimized",
+      "task": "gzip",
+      "input": 4487,
+      "output": 750,
+      "total": 5237,
+      "usd_standard": 0.008237,
+      "seconds": 19.51222269999562,
+      "task_ok": true,
+      "acceptance_passed": 12,
+      "retries": 0
+    },
+    {
+      "name": "2_gzip_optimized_attempt2",
+      "mode": "optimized",
+      "task": "gzip",
+      "input": 4485,
+      "output": 621,
+      "total": 5106,
+      "usd_standard": 0.00759,
+      "seconds": 18.831518499995582,
+      "task_ok": true,
+      "acceptance_passed": 12,
+      "retries": 0
+    },
+    {
+      "name": "1_gzip_plain_attempt2",
+      "mode": "plain",
+      "task": "gzip",
+      "input": 7765,
+      "output": 875,
+      "total": 8640,
+      "usd_standard": 0.01214,
+      "seconds": 21.717229800000496,
+      "task_ok": true,
+      "acceptance_passed": 12,
+      "retries": 0
+    },
+    {
+      "name": "12_gzip_plain_attempt1",
+      "mode": "plain",
+      "task": "gzip",
+      "input": 7765,
+      "output": 978,
+      "total": 8743,
+      "usd_standard": 0.012655,
+      "seconds": 23.309589399999822,
+      "task_ok": true,
+      "acceptance_passed": 12,
+      "retries": 0
+    },
+    {
+      "name": "6_top_optimized_attempt2",
+      "mode": "optimized",
+      "task": "top",
+      "input": 4511,
+      "output": 1297,
+      "total": 5808,
+      "usd_standard": 0.010996,
+      "seconds": 26.113676100001612,
+      "task_ok": true,
+      "acceptance_passed": 12,
+      "retries": 0
+    },
+    {
+      "name": "6_top_optimized_attempt3",
+      "mode": "optimized",
+      "task": "top",
+      "input": 4509,
+      "output": 1264,
+      "total": 5773,
+      "usd_standard": 0.010829,
+      "seconds": 25.15334090000397,
+      "task_ok": true,
+      "acceptance_passed": 12,
+      "retries": 0
+    },
+    {
+      "name": "5_top_plain_attempt3",
+      "mode": "plain",
+      "task": "top",
+      "input": 7799,
+      "output": 1668,
+      "total": 9467,
+      "usd_standard": 0.016139,
+      "seconds": 30.507329799998843,
+      "task_ok": true,
+      "acceptance_passed": 12,
+      "retries": 0
+    },
+    {
+      "name": "9_top_plain_attempt3",
+      "mode": "plain",
+      "task": "top",
+      "input": 7795,
+      "output": 1820,
+      "total": 9615,
+      "usd_standard": 0.016895,
+      "seconds": 37.93621699999494,
+      "task_ok": true,
+      "acceptance_passed": 12,
+      "retries": 0
+    }
+  ],
+  "overall": {
+    "plain": {
+      "total": 55014,
+      "input": 46758,
+      "output": 8256,
+      "usd_standard": 0.088038,
+      "seconds": 167.5022575,
+      "task_ok": 6,
+      "acceptance_passed": 72,
+      "retries": 0
+    },
+    "optimized": {
+      "total": 32921,
+      "input": 27055,
+      "output": 5866,
+      "usd_standard": 0.056385,
+      "seconds": 131.7019325,
+      "task_ok": 6,
+      "acceptance_passed": 72,
+      "retries": 0
+    },
+    "reduction_pct": {
+      "total": 40.159,
+      "usd_standard": 35.954,
+      "seconds": 21.373
+    }
+  },
+  "tasks": {
+    "combine": {
+      "plain": {
+        "total": 18549,
+        "input": 15634,
+        "output": 2915,
+        "usd_standard": 0.030209,
+        "seconds": 54.0318915,
+        "task_ok": 2,
+        "acceptance_passed": 24,
+        "retries": 0
+      },
+      "optimized": {
+        "total": 10997,
+        "input": 9063,
+        "output": 1934,
+        "usd_standard": 0.018733,
+        "seconds": 42.0911743,
+        "task_ok": 2,
+        "acceptance_passed": 24,
+        "retries": 0
+      },
+      "reduction_pct": {
+        "total": 40.714,
+        "usd_standard": 37.989,
+        "seconds": 22.099
+      }
+    },
+    "gzip": {
+      "plain": {
+        "total": 17383,
+        "input": 15530,
+        "output": 1853,
+        "usd_standard": 0.024795,
+        "seconds": 45.0268192,
+        "task_ok": 2,
+        "acceptance_passed": 24,
+        "retries": 0
+      },
+      "optimized": {
+        "total": 10343,
+        "input": 8972,
+        "output": 1371,
+        "usd_standard": 0.015827,
+        "seconds": 38.3437412,
+        "task_ok": 2,
+        "acceptance_passed": 24,
+        "retries": 0
+      },
+      "reduction_pct": {
+        "total": 40.499,
+        "usd_standard": 36.169,
+        "seconds": 14.842
+      }
+    },
+    "top": {
+      "plain": {
+        "total": 19082,
+        "input": 15594,
+        "output": 3488,
+        "usd_standard": 0.033034,
+        "seconds": 68.4435468,
+        "task_ok": 2,
+        "acceptance_passed": 24,
+        "retries": 0
+      },
+      "optimized": {
+        "total": 11581,
+        "input": 9020,
+        "output": 2561,
+        "usd_standard": 0.021825,
+        "seconds": 51.267017,
+        "task_ok": 2,
+        "acceptance_passed": 24,
+        "retries": 0
+      },
+      "reduction_pct": {
+        "total": 39.309,
+        "usd_standard": 33.932,
+        "seconds": 25.096
+      }
+    }
+  }
+}

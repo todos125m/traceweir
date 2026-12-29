@@ -1,0 +1,56 @@
+[
+  {
+    "label": "complete",
+    "rule": "complete",
+    "target": "",
+    "expected": true
+  },
+  {
+    "label": "closed",
+    "rule": "closed",
+    "target": "",
+    "expected": true
+  },
+  {
+    "label": "conflicts_at_most",
+    "rule": "conflicts_at_most",
+    "target": "",
+    "expected": 1
+  },
+  {
+    "label": "status",
+    "rule": "status",
+    "target": "validate",
+    "expected": "committed"
+  },
+  {
+    "label": "attempts_at_most",
+    "rule": "attempts_at_most",
+    "target": "worker_1",
+    "expected": 2
+  },
+  {
+    "label": "writes_at_most",
+    "rule": "writes_at_most",
+    "target": "counter",
+    "expected": 2
+  },
+  {
+    "label": "events_at_least",
+    "rule": "events_at_least",
+    "target": "retry",
+    "expected": 1
+  },
+  {
+    "label": "caused_by",
+    "rule": "caused_by",
+    "target": "validate",
+    "expected": "worker_0"
+  },
+  {
+    "label": "equals",
+    "rule": "equals",
+    "target": "counter",
+    "expected": 2
+  }
+]

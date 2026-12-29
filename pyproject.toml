@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "traceweir"
+version = '0.5.0'
+license='MIT'
+readme='README.md'
+description = "Replayable optimistic state transitions for tool-using agents"
+requires-python = ">=3.12"
+dependencies = ["opentelemetry-api>=1.32,<2"]
+
+[project.urls]
+Repository = "https://github.com/todos125m/traceweir"
+Issues = "https://github.com/todos125m/traceweir/issues"
+
+[project.scripts]
+traceweir = "traceweir.cli:main"
+
+[project.optional-dependencies]
+integrations = ["mcp>=2.4,<3","openai-agents>=0.30,<1","langgraph>=1.3,<2"]
+dev = ["pytest","pytest-cov","mypy","ruff","tiktoken","opentelemetry-sdk","truststore"]
+
+[tool.setuptools]
+packages = ["traceweir", "traceweir.compact", "traceweir_batch", "traceweir_single", "adapters"]
+package-dir = {traceweir = "src/traceweir", adapters = "adapters", traceweir_batch = "src/traceweir_batch", traceweir_single = "src/traceweir_single"}
+
+[tool.pytest.ini_options]
+pythonpath=["src","."]
+testpaths=["tests"]
+filterwarnings=["error"]
+
+[tool.mypy]
+strict=true
+mypy_path="src"
+warn_unused_configs=true
+
+[tool.ruff]
+line-length= 80
+target-version="py312"
+
+[tool.ruff.lint]
+select=["E4","E7","E9","F","I","B","UP","ASYNC"]
